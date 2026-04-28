@@ -1,0 +1,115 @@
+2026-04-22 21:33:28,188 - agent - ERROR - vector_store.py:90 - Failed to load file: C:\Users\zyf\Desktop\agentObject\data\伪9.txt, error: No module named 'chardet'
+Traceback (most recent call last):
+  File "C:\Users\zyf\AppData\Local\Programs\Python\Python312\Lib\site-packages\langchain_community\document_loaders\text.py", line 43, in lazy_load
+    text = f.read()
+           ^^^^^^^^
+UnicodeDecodeError: 'gbk' codec can't decode byte 0x80 in position 70: illegal multibyte sequence
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\zyf\Desktop\agentObject\rag\vector_store.py", line 76, in load_document
+    documents: list[Document] = get_file_documents(path)
+                                ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\zyf\Desktop\agentObject\rag\vector_store.py", line 55, in get_file_documents
+    return txt_loader(read_path)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\zyf\Desktop\agentObject\utils\file_handler.py", line 45, in txt_loader
+    return TextLoader(filepath, autodetect_encoding=True).load()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\zyf\AppData\Local\Programs\Python\Python312\Lib\site-packages\langchain_core\document_loaders\base.py", line 43, in load
+    return list(self.lazy_load())
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\zyf\AppData\Local\Programs\Python\Python312\Lib\site-packages\langchain_community\document_loaders\text.py", line 46, in lazy_load
+    detected_encodings = detect_file_encodings(self.file_path)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\zyf\AppData\Local\Programs\Python\Python312\Lib\site-packages\langchain_community\document_loaders\helpers.py", line 31, in detect_file_encodings
+    import chardet
+ModuleNotFoundError: No module named 'chardet'
+2026-04-22 21:33:28,377 - agent - ERROR - vector_store.py:90 - Failed to load file: C:\Users\zyf\Desktop\agentObject\data\新闻.pdf, error: Stream has ended unexpectedly
+Traceback (most recent call last):
+  File "C:\Users\zyf\Desktop\agentObject\rag\vector_store.py", line 76, in load_document
+    documents: list[Document] = get_file_documents(path)
+                                ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\zyf\Desktop\agentObject\rag\vector_store.py", line 57, in get_file_documents
+    return pdf_loader(read_path)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\zyf\Desktop\agentObject\utils\file_handler.py", line 42, in pdf_loader
+    return PyPDFLoader(filepath,password).load()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\zyf\AppData\Local\Programs\Python\Python312\Lib\site-packages\langchain_core\document_loaders\base.py", line 43, in load
+    return list(self.lazy_load())
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\zyf\AppData\Local\Programs\Python\Python312\Lib\site-packages\langchain_community\document_loaders\pdf.py", line 305, in lazy_load
+    yield from self.parser.lazy_parse(blob)
+  File "C:\Users\zyf\AppData\Local\Programs\Python\Python312\Lib\site-packages\langchain_community\document_loaders\parsers\pdf.py", line 384, in lazy_parse
+    pdf_reader = pypdf.PdfReader(pdf_file_obj, password=self.password)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\zyf\AppData\Local\Programs\Python\Python312\Lib\site-packages\pypdf\_reader.py", line 149, in __init__
+    self._initialize_stream(stream)
+  File "C:\Users\zyf\AppData\Local\Programs\Python\Python312\Lib\site-packages\pypdf\_reader.py", line 171, in _initialize_stream
+    self.read(stream)
+  File "C:\Users\zyf\AppData\Local\Programs\Python\Python312\Lib\site-packages\pypdf\_reader.py", line 661, in read
+    self._find_eof_marker(stream)
+  File "C:\Users\zyf\AppData\Local\Programs\Python\Python312\Lib\site-packages\pypdf\_reader.py", line 767, in _find_eof_marker
+    line = read_previous_line(stream)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\zyf\AppData\Local\Programs\Python\Python312\Lib\site-packages\pypdf\_utils.py", line 330, in read_previous_line
+    raise PdfStreamError(STREAM_TRUNCATED_PREMATURELY)
+pypdf.errors.PdfStreamError: Stream has ended unexpectedly
+2026-04-22 21:33:28,380 - agent - ERROR - vector_store.py:90 - Failed to load file: C:\Users\zyf\Desktop\agentObject\data\经典比赛.txt, error: No module named 'chardet'
+Traceback (most recent call last):
+  File "C:\Users\zyf\AppData\Local\Programs\Python\Python312\Lib\site-packages\langchain_community\document_loaders\text.py", line 43, in lazy_load
+    text = f.read()
+           ^^^^^^^^
+UnicodeDecodeError: 'gbk' codec can't decode byte 0x80 in position 30: illegal multibyte sequence
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\zyf\Desktop\agentObject\rag\vector_store.py", line 76, in load_document
+    documents: list[Document] = get_file_documents(path)
+                                ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\zyf\Desktop\agentObject\rag\vector_store.py", line 55, in get_file_documents
+    return txt_loader(read_path)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\zyf\Desktop\agentObject\utils\file_handler.py", line 45, in txt_loader
+    return TextLoader(filepath, autodetect_encoding=True).load()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\zyf\AppData\Local\Programs\Python\Python312\Lib\site-packages\langchain_core\document_loaders\base.py", line 43, in load
+    return list(self.lazy_load())
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\zyf\AppData\Local\Programs\Python\Python312\Lib\site-packages\langchain_community\document_loaders\text.py", line 46, in lazy_load
+    detected_encodings = detect_file_encodings(self.file_path)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\zyf\AppData\Local\Programs\Python\Python312\Lib\site-packages\langchain_community\document_loaders\helpers.py", line 31, in detect_file_encodings
+    import chardet
+ModuleNotFoundError: No module named 'chardet'
+2026-04-22 21:33:28,382 - agent - ERROR - vector_store.py:90 - Failed to load file: C:\Users\zyf\Desktop\agentObject\data\边后卫.txt, error: No module named 'chardet'
+Traceback (most recent call last):
+  File "C:\Users\zyf\AppData\Local\Programs\Python\Python312\Lib\site-packages\langchain_community\document_loaders\text.py", line 43, in lazy_load
+    text = f.read()
+           ^^^^^^^^
+UnicodeDecodeError: 'gbk' codec can't decode byte 0xa8 in position 86: illegal multibyte sequence
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\zyf\Desktop\agentObject\rag\vector_store.py", line 76, in load_document
+    documents: list[Document] = get_file_documents(path)
+                                ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\zyf\Desktop\agentObject\rag\vector_store.py", line 55, in get_file_documents
+    return txt_loader(read_path)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\zyf\Desktop\agentObject\utils\file_handler.py", line 45, in txt_loader
+    return TextLoader(filepath, autodetect_encoding=True).load()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\zyf\AppData\Local\Programs\Python\Python312\Lib\site-packages\langchain_core\document_loaders\base.py", line 43, in load
+    return list(self.lazy_load())
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\zyf\AppData\Local\Programs\Python\Python312\Lib\site-packages\langchain_community\document_loaders\text.py", line 46, in lazy_load
+    detected_encodings = detect_file_encodings(self.file_path)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\zyf\AppData\Local\Programs\Python\Python312\Lib\site-packages\langchain_community\document_loaders\helpers.py", line 31, in detect_file_encodings
+    import chardet
+ModuleNotFoundError: No module named 'chardet'

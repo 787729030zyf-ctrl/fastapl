@@ -1,0 +1,49 @@
+2026-04-27 12:47:19,831 - agent - INFO - middleware.py:37 - [log_before_model]即将调用模型，有3条消息
+2026-04-27 12:47:24,574 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：player_performance_db
+2026-04-27 12:47:24,574 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'full_name': 'Harry Kane', 'metric_focus': 'all'}
+2026-04-27 12:47:24,585 - agent - INFO - middleware.py:23 - [tool monitor]工具player_performance_db调用成功
+2026-04-27 12:47:24,585 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：historical_archive_search
+2026-04-27 12:47:24,587 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'query_type': 'milestone_alerts', 'player_name': 'Harry Kane'}
+2026-04-27 12:47:24,587 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：football_news_crawler
+2026-04-27 12:47:24,588 - agent - INFO - middleware.py:23 - [tool monitor]工具historical_archive_search调用成功
+2026-04-27 12:47:24,590 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'query': 'Harry Kane', 'category': 'general'}
+2026-04-27 12:47:24,590 - agent - INFO - middleware.py:23 - [tool monitor]工具football_news_crawler调用成功
+2026-04-27 12:47:24,593 - agent - INFO - middleware.py:37 - [log_before_model]即将调用模型，有7条消息
+2026-04-27 12:47:29,653 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：historical_archive_search
+2026-04-27 12:47:29,654 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'query_type': 'trophy_cabinet', 'club_name': 'Bayern Munich'}
+2026-04-27 12:47:29,654 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：player_performance_db
+2026-04-27 12:47:29,657 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'full_name': 'Harry Kane', 'season_year': '2025'}
+2026-04-27 12:47:29,656 - agent - INFO - middleware.py:23 - [tool monitor]工具historical_archive_search调用成功
+2026-04-27 12:47:29,659 - agent - INFO - middleware.py:23 - [tool monitor]工具player_performance_db调用成功
+2026-04-27 12:47:29,662 - agent - INFO - middleware.py:37 - [log_before_model]即将调用模型，有10条消息
+2026-04-27 12:47:33,078 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：historical_archive_search
+2026-04-27 12:47:33,078 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'query_type': 'h2h_record', 'team_a': 'Tottenham Hotspur', 'team_b': 'Bayern Munich'}
+2026-04-27 12:47:33,079 - agent - INFO - middleware.py:23 - [tool monitor]工具historical_archive_search调用成功
+2026-04-27 12:47:33,080 - agent - INFO - middleware.py:37 - [log_before_model]即将调用模型，有12条消息
+2026-04-27 12:48:37,754 - agent - INFO - middleware.py:37 - [log_before_model]即将调用模型，有5条消息
+2026-04-27 12:49:27,196 - agent - INFO - middleware.py:37 - [log_before_model]即将调用模型，有7条消息
+2026-04-27 12:50:36,041 - agent - INFO - middleware.py:37 - [log_before_model]即将调用模型，有9条消息
+2026-04-27 13:06:13,324 - agent - INFO - middleware.py:37 - [log_before_model]即将调用模型，有11条消息
+2026-04-27 13:06:18,315 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：football_news_crawler
+2026-04-27 13:06:18,315 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'query': 'Kylian Mbappé', 'category': 'general'}
+2026-04-27 13:06:18,315 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：player_performance_db
+2026-04-27 13:06:18,315 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'full_name': 'Kylian Mbappé', 'metric_focus': 'all'}
+2026-04-27 13:06:18,315 - agent - INFO - middleware.py:23 - [tool monitor]工具player_performance_db调用成功
+2026-04-27 13:06:18,315 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：historical_archive_search
+2026-04-27 13:06:18,315 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'query_type': 'milestone_alerts', 'player_name': 'Kylian Mbappé'}
+2026-04-27 13:06:18,322 - agent - INFO - middleware.py:23 - [tool monitor]工具historical_archive_search调用成功
+2026-04-27 13:06:18,315 - agent - INFO - middleware.py:23 - [tool monitor]工具football_news_crawler调用成功
+2026-04-27 13:06:18,325 - agent - INFO - middleware.py:37 - [log_before_model]即将调用模型，有15条消息
+2026-04-27 13:06:20,954 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：football_realtime_api
+2026-04-27 13:06:20,954 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'query_type': 'league_table', 'league_id': 'LIGUE1'}
+2026-04-27 13:06:20,954 - agent - INFO - middleware.py:23 - [tool monitor]工具football_realtime_api调用成功
+2026-04-27 13:06:20,960 - agent - INFO - middleware.py:37 - [log_before_model]即将调用模型，有17条消息
+2026-04-27 13:06:25,492 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：tactical_analysis_engine
+2026-04-27 13:06:25,492 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'home_team': 'Real Madrid', 'away_team': 'PSG', 'home_formation': '4-3-3', 'away_formation': '4-2-3-1', 'injury_context': 'Mbappé fit, no major absences', 'analysis_focus': 'all'}
+2026-04-27 13:06:25,493 - agent - INFO - middleware.py:23 - [tool monitor]工具tactical_analysis_engine调用成功
+2026-04-27 13:06:25,494 - agent - INFO - middleware.py:37 - [log_before_model]即将调用模型，有19条消息
+2026-04-27 13:10:27,264 - agent - INFO - middleware.py:37 - [log_before_model]即将调用模型，有13条消息
+2026-04-27 13:10:30,949 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：football_news_crawler
+2026-04-27 13:10:30,949 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'query': 'Harry Kane', 'category': 'injury'}
+2026-04-27 13:10:30,949 - agent - INFO - middleware.py:23 - [tool monitor]工具football_news_crawler调用成功
+2026-04-27 13:10:30,956 - agent - INFO - middleware.py:37 - [log_before_model]即将调用模型，有15条消息

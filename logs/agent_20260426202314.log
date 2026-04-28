@@ -1,0 +1,39 @@
+2026-04-26 20:23:49,885 - agent - INFO - middleware.py:37 - [log_before_model]即将调用模型，有1条消息
+2026-04-26 20:23:52,228 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：rag_summary
+2026-04-26 20:23:52,228 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'query': '高位逼抢战术定义、执行要点和典型代表球队'}
+2026-04-26 20:24:09,127 - agent - INFO - middleware.py:23 - [tool monitor]工具rag_summary调用成功
+2026-04-26 20:24:09,127 - agent - INFO - middleware.py:37 - [log_before_model]即将调用模型，有3条消息
+2026-04-26 20:28:12,773 - agent - INFO - middleware.py:37 - [log_before_model]即将调用模型，有1条消息
+2026-04-26 20:28:16,319 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：historical_archive_search
+2026-04-26 20:28:16,319 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'query_type': 'milestone_alerts', 'player_name': 'Harry Kane'}
+2026-04-26 20:28:16,322 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：player_performance_db
+2026-04-26 20:28:16,334 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'full_name': 'Harry Kane', 'metric_focus': 'all'}
+2026-04-26 20:28:16,334 - agent - INFO - middleware.py:23 - [tool monitor]工具historical_archive_search调用成功
+2026-04-26 20:28:16,340 - agent - INFO - middleware.py:23 - [tool monitor]工具player_performance_db调用成功
+2026-04-26 20:28:16,340 - agent - INFO - middleware.py:37 - [log_before_model]即将调用模型，有4条消息
+2026-04-26 20:28:18,761 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：football_news_crawler
+2026-04-26 20:28:18,761 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'query': 'Harry Kane', 'category': 'general'}
+2026-04-26 20:28:18,767 - agent - INFO - middleware.py:23 - [tool monitor]工具football_news_crawler调用成功
+2026-04-26 20:28:18,769 - agent - INFO - middleware.py:37 - [log_before_model]即将调用模型，有6条消息
+2026-04-26 20:28:20,837 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：rag_summary
+2026-04-26 20:28:20,838 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'query': 'Harry Kane playing style and tactical role'}
+2026-04-26 20:28:35,910 - agent - INFO - middleware.py:23 - [tool monitor]工具rag_summary调用成功
+2026-04-26 20:28:35,910 - agent - INFO - middleware.py:37 - [log_before_model]即将调用模型，有8条消息
+2026-04-26 21:13:43,070 - agent - INFO - middleware.py:37 - [log_before_model]即将调用模型，有1条消息
+2026-04-26 21:13:45,999 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：football_news_crawler
+2026-04-26 21:13:45,999 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'query': '格纳布里', 'category': 'injury'}
+2026-04-26 21:13:46,003 - agent - INFO - middleware.py:23 - [tool monitor]工具football_news_crawler调用成功
+2026-04-26 21:13:46,021 - agent - INFO - middleware.py:37 - [log_before_model]即将调用模型，有3条消息
+2026-04-26 21:13:48,665 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：player_performance_db
+2026-04-26 21:13:48,665 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'full_name': 'Serge Gnabry', 'metric_focus': 'seasonal_stats'}
+2026-04-26 21:13:48,665 - agent - INFO - middleware.py:23 - [tool monitor]工具player_performance_db调用成功
+2026-04-26 21:13:48,675 - agent - INFO - middleware.py:37 - [log_before_model]即将调用模型，有5条消息
+2026-04-26 21:14:12,409 - agent - INFO - middleware.py:37 - [log_before_model]即将调用模型，有1条消息
+2026-04-26 21:14:14,758 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：football_news_crawler
+2026-04-26 21:14:14,758 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'query': '格纳布里', 'category': 'injury'}
+2026-04-26 21:14:14,759 - agent - INFO - middleware.py:23 - [tool monitor]工具football_news_crawler调用成功
+2026-04-26 21:14:14,761 - agent - INFO - middleware.py:37 - [log_before_model]即将调用模型，有3条消息
+2026-04-26 21:14:17,130 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：player_performance_db
+2026-04-26 21:14:17,130 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'full_name': 'Serge Gnabry', 'metric_focus': 'seasonal_stats'}
+2026-04-26 21:14:17,138 - agent - INFO - middleware.py:23 - [tool monitor]工具player_performance_db调用成功
+2026-04-26 21:14:17,141 - agent - INFO - middleware.py:37 - [log_before_model]即将调用模型，有5条消息

@@ -1,0 +1,1 @@
+2026-04-22 15:59:23,060 - agent - ERROR - prompt_loader.py:14 - 解析提示词出错[Errno 2] No such file or directory: 'C:\\Users\\zyf\\Desktop\\agentObject\\prompts/main_prompt.txt'

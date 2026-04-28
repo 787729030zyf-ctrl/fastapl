@@ -1,0 +1,27 @@
+2026-04-27 13:28:51,854 - agent - INFO - middleware.py:37 - [log_before_model]即将调用模型，有19条消息
+2026-04-27 13:28:56,873 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：football_news_crawler
+2026-04-27 13:28:56,873 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{}
+2026-04-27 13:28:56,873 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：historical_archive_search
+2026-04-27 13:28:56,876 - agent - INFO - middleware.py:23 - [tool monitor]工具football_news_crawler调用成功
+2026-04-27 13:28:56,876 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{}
+2026-04-27 13:28:56,876 - agent - INFO - middleware.py:23 - [tool monitor]工具historical_archive_search调用成功
+2026-04-27 13:28:56,876 - agent - INFO - middleware.py:37 - [log_before_model]即将调用模型，有22条消息
+2026-04-27 13:29:00,899 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：football_news_crawler
+2026-04-27 13:29:00,900 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{}
+2026-04-27 13:29:00,900 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：historical_archive_search
+2026-04-27 13:29:00,901 - agent - INFO - middleware.py:23 - [tool monitor]工具football_news_crawler调用成功
+2026-04-27 13:29:00,901 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{}
+2026-04-27 13:29:00,901 - agent - INFO - middleware.py:23 - [tool monitor]工具historical_archive_search调用成功
+2026-04-27 13:29:00,902 - agent - INFO - middleware.py:37 - [log_before_model]即将调用模型，有25条消息
+2026-04-27 13:29:03,067 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：player_performance_db
+2026-04-27 13:29:03,067 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'full_name': 'Lionel Messi', 'metric_focus': 'all'}
+2026-04-27 13:29:03,067 - agent - INFO - middleware.py:23 - [tool monitor]工具player_performance_db调用成功
+2026-04-27 13:29:03,067 - agent - INFO - middleware.py:37 - [log_before_model]即将调用模型，有27条消息
+2026-04-27 13:29:04,854 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：football_news_crawler
+2026-04-27 13:29:04,854 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'query': 'Lionel Messi', 'category': 'injury'}
+2026-04-27 13:29:04,854 - agent - INFO - middleware.py:23 - [tool monitor]工具football_news_crawler调用成功
+2026-04-27 13:29:04,854 - agent - INFO - middleware.py:37 - [log_before_model]即将调用模型，有29条消息
+2026-04-27 13:29:07,406 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：historical_archive_search
+2026-04-27 13:29:07,406 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'query_type': 'milestone_alerts', 'player_name': 'Lionel Messi'}
+2026-04-27 13:29:07,411 - agent - INFO - middleware.py:23 - [tool monitor]工具historical_archive_search调用成功
+2026-04-27 13:29:07,415 - agent - INFO - middleware.py:37 - [log_before_model]即将调用模型，有31条消息

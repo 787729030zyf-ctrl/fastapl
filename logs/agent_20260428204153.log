@@ -1,0 +1,44 @@
+2026-04-28 20:45:51,003 - agent - INFO - middleware.py:37 - [log_before_model]即将调用模型，有22条消息
+2026-04-28 20:45:53,184 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：football_news_crawler
+2026-04-28 20:45:53,186 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'query': '埃基蒂克', 'category': 'injury'}
+2026-04-28 20:45:53,188 - agent - INFO - middleware.py:23 - [tool monitor]工具football_news_crawler调用成功
+2026-04-28 20:45:53,189 - agent - INFO - middleware.py:37 - [log_before_model]即将调用模型，有24条消息
+2026-04-28 20:47:36,846 - agent - INFO - middleware.py:37 - [log_before_model]即将调用模型，有24条消息
+2026-04-28 20:47:38,996 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：football_news_crawler
+2026-04-28 20:47:38,996 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'query': '埃基蒂克', 'category': 'injury'}
+2026-04-28 20:47:38,996 - agent - INFO - middleware.py:23 - [tool monitor]工具football_news_crawler调用成功
+2026-04-28 20:47:38,996 - agent - INFO - middleware.py:37 - [log_before_model]即将调用模型，有26条消息
+2026-04-28 20:48:10,658 - agent - INFO - middleware.py:37 - [log_before_model]即将调用模型，有26条消息
+2026-04-28 20:48:14,657 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：rag_summary
+2026-04-28 20:48:14,658 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{}
+2026-04-28 20:48:14,659 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：player_performance_db
+2026-04-28 20:48:14,660 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{}
+2026-04-28 20:48:14,661 - agent - INFO - middleware.py:23 - [tool monitor]工具rag_summary调用成功
+2026-04-28 20:48:14,662 - agent - INFO - middleware.py:23 - [tool monitor]工具player_performance_db调用成功
+2026-04-28 20:48:14,663 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：football_news_crawler
+2026-04-28 20:48:14,667 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'query': '埃基蒂克', 'category': 'injury'}
+2026-04-28 20:48:14,669 - agent - INFO - middleware.py:23 - [tool monitor]工具football_news_crawler调用成功
+2026-04-28 20:48:14,674 - agent - INFO - middleware.py:37 - [log_before_model]即将调用模型，有30条消息
+2026-04-28 20:48:17,556 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：player_performance_db
+2026-04-28 20:48:17,557 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'full_name': 'Hugo Ekitiké', 'metric_focus': 'all'}
+2026-04-28 20:48:17,559 - agent - INFO - middleware.py:23 - [tool monitor]工具player_performance_db调用成功
+2026-04-28 20:48:17,560 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：rag_summary
+2026-04-28 20:48:17,560 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{}
+2026-04-28 20:48:17,560 - agent - INFO - middleware.py:23 - [tool monitor]工具rag_summary调用成功
+2026-04-28 20:48:17,561 - agent - INFO - middleware.py:37 - [log_before_model]即将调用模型，有33条消息
+2026-04-28 20:48:19,428 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：rag_summary
+2026-04-28 20:48:19,428 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'query': '埃基蒂克 伤病历史 职业生涯'}
+2026-04-28 20:48:31,022 - agent - INFO - middleware.py:23 - [tool monitor]工具rag_summary调用成功
+2026-04-28 20:48:31,022 - agent - INFO - middleware.py:37 - [log_before_model]即将调用模型，有35条消息
+2026-04-28 20:54:13,943 - agent - INFO - middleware.py:37 - [log_before_model]即将调用模型，有28条消息
+2026-04-28 20:54:17,154 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：football_news_crawler
+2026-04-28 20:54:17,154 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：rag_summary
+2026-04-28 20:54:17,154 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'query': '埃基蒂克', 'category': 'injury'}
+2026-04-28 20:54:17,154 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{}
+2026-04-28 20:54:17,159 - agent - INFO - middleware.py:23 - [tool monitor]工具rag_summary调用成功
+2026-04-28 20:54:17,159 - agent - INFO - middleware.py:23 - [tool monitor]工具football_news_crawler调用成功
+2026-04-28 20:54:17,159 - agent - INFO - middleware.py:37 - [log_before_model]即将调用模型，有31条消息
+2026-04-28 20:54:19,200 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：rag_summary
+2026-04-28 20:54:19,200 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'query': '埃基蒂克 伤病'}
+2026-04-28 20:54:30,707 - agent - INFO - middleware.py:23 - [tool monitor]工具rag_summary调用成功
+2026-04-28 20:54:30,710 - agent - INFO - middleware.py:37 - [log_before_model]即将调用模型，有33条消息

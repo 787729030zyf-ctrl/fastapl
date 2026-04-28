@@ -1,0 +1,7 @@
+2026-04-28 20:23:27,800 - agent - INFO - vector_store.py:90 - 添加成功C:\Users\zyf\Desktop\agentObject\data\new.txt
+2026-04-28 20:23:27,801 - agent - INFO - vector_store.py:73 - 文件 C:\Users\zyf\Desktop\agentObject\data\伪9.txt已经存在，跳过
+2026-04-28 20:23:27,801 - agent - INFO - vector_store.py:73 - 文件 C:\Users\zyf\Desktop\agentObject\data\战术50问.txt已经存在，跳过
+2026-04-28 20:23:27,801 - agent - INFO - vector_store.py:73 - 文件 C:\Users\zyf\Desktop\agentObject\data\新闻.pdf已经存在，跳过
+2026-04-28 20:23:27,801 - agent - INFO - vector_store.py:73 - 文件 C:\Users\zyf\Desktop\agentObject\data\球员50问.txt已经存在，跳过
+2026-04-28 20:23:27,801 - agent - INFO - vector_store.py:73 - 文件 C:\Users\zyf\Desktop\agentObject\data\经典比赛.txt已经存在，跳过
+2026-04-28 20:23:27,801 - agent - INFO - vector_store.py:73 - 文件 C:\Users\zyf\Desktop\agentObject\data\边后卫.txt已经存在，跳过

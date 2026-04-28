@@ -1,0 +1,4 @@
+2026-04-22 21:39:15,368 - agent - INFO - vector_store.py:72 - File already exists in vector store, skip: C:\Users\zyf\Desktop\agentObject\data\伪9.txt
+2026-04-22 21:39:15,369 - agent - INFO - vector_store.py:72 - File already exists in vector store, skip: C:\Users\zyf\Desktop\agentObject\data\新闻.pdf
+2026-04-22 21:39:15,370 - agent - INFO - vector_store.py:72 - File already exists in vector store, skip: C:\Users\zyf\Desktop\agentObject\data\经典比赛.txt
+2026-04-22 21:39:15,370 - agent - INFO - vector_store.py:72 - File already exists in vector store, skip: C:\Users\zyf\Desktop\agentObject\data\边后卫.txt

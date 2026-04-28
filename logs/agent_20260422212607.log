@@ -1,0 +1,102 @@
+2026-04-22 21:26:07,850 - agent - ERROR - vector_store.py:36 - 文件不存在
+2026-04-22 21:26:07,850 - agent - ERROR - vector_store.py:80 - data\伪9.txt加载异常，Error loading data\伪9.txt
+Traceback (most recent call last):
+  File "C:\Users\zyf\AppData\Local\Programs\Python\Python312\Lib\site-packages\langchain_community\document_loaders\text.py", line 43, in lazy_load
+    text = f.read()
+           ^^^^^^^^
+UnicodeDecodeError: 'gbk' codec can't decode byte 0x80 in position 70: illegal multibyte sequence
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\zyf\Desktop\agentObject\rag\vector_store.py", line 67, in load_document
+    documents:list[Document]=get_file_documents(path)#读取document对象
+                             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\zyf\Desktop\agentObject\rag\vector_store.py", line 53, in get_file_documents
+    return txt_loader(read_path)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\zyf\Desktop\agentObject\utils\file_handler.py", line 45, in txt_loader
+    return TextLoader(filepath).load()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\zyf\AppData\Local\Programs\Python\Python312\Lib\site-packages\langchain_core\document_loaders\base.py", line 43, in load
+    return list(self.lazy_load())
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\zyf\AppData\Local\Programs\Python\Python312\Lib\site-packages\langchain_community\document_loaders\text.py", line 56, in lazy_load
+    raise RuntimeError(f"Error loading {self.file_path}") from e
+RuntimeError: Error loading data\伪9.txt
+2026-04-22 21:26:07,930 - agent - ERROR - vector_store.py:80 - data\新闻.pdf加载异常，`pypdf` package not found, please install it with `pip install pypdf`
+Traceback (most recent call last):
+  File "C:\Users\zyf\AppData\Local\Programs\Python\Python312\Lib\site-packages\langchain_community\document_loaders\parsers\pdf.py", line 359, in lazy_parse
+    import pypdf
+ModuleNotFoundError: No module named 'pypdf'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\zyf\Desktop\agentObject\rag\vector_store.py", line 67, in load_document
+    documents:list[Document]=get_file_documents(path)#读取document对象
+                             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\zyf\Desktop\agentObject\rag\vector_store.py", line 55, in get_file_documents
+    return pdf_loader(read_path)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\zyf\Desktop\agentObject\utils\file_handler.py", line 42, in pdf_loader
+    return PyPDFLoader(filepath,password).load()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\zyf\AppData\Local\Programs\Python\Python312\Lib\site-packages\langchain_core\document_loaders\base.py", line 43, in load
+    return list(self.lazy_load())
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\zyf\AppData\Local\Programs\Python\Python312\Lib\site-packages\langchain_community\document_loaders\pdf.py", line 305, in lazy_load
+    yield from self.parser.lazy_parse(blob)
+  File "C:\Users\zyf\AppData\Local\Programs\Python\Python312\Lib\site-packages\langchain_community\document_loaders\parsers\pdf.py", line 361, in lazy_parse
+    raise ImportError(
+ImportError: `pypdf` package not found, please install it with `pip install pypdf`
+2026-04-22 21:26:07,932 - agent - ERROR - vector_store.py:80 - data\经典比赛.txt加载异常，Error loading data\经典比赛.txt
+Traceback (most recent call last):
+  File "C:\Users\zyf\AppData\Local\Programs\Python\Python312\Lib\site-packages\langchain_community\document_loaders\text.py", line 43, in lazy_load
+    text = f.read()
+           ^^^^^^^^
+UnicodeDecodeError: 'gbk' codec can't decode byte 0x80 in position 30: illegal multibyte sequence
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\zyf\Desktop\agentObject\rag\vector_store.py", line 67, in load_document
+    documents:list[Document]=get_file_documents(path)#读取document对象
+                             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\zyf\Desktop\agentObject\rag\vector_store.py", line 53, in get_file_documents
+    return txt_loader(read_path)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\zyf\Desktop\agentObject\utils\file_handler.py", line 45, in txt_loader
+    return TextLoader(filepath).load()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\zyf\AppData\Local\Programs\Python\Python312\Lib\site-packages\langchain_core\document_loaders\base.py", line 43, in load
+    return list(self.lazy_load())
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\zyf\AppData\Local\Programs\Python\Python312\Lib\site-packages\langchain_community\document_loaders\text.py", line 56, in lazy_load
+    raise RuntimeError(f"Error loading {self.file_path}") from e
+RuntimeError: Error loading data\经典比赛.txt
+2026-04-22 21:26:07,934 - agent - ERROR - vector_store.py:80 - data\边后卫.txt加载异常，Error loading data\边后卫.txt
+Traceback (most recent call last):
+  File "C:\Users\zyf\AppData\Local\Programs\Python\Python312\Lib\site-packages\langchain_community\document_loaders\text.py", line 43, in lazy_load
+    text = f.read()
+           ^^^^^^^^
+UnicodeDecodeError: 'gbk' codec can't decode byte 0xa8 in position 86: illegal multibyte sequence
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\zyf\Desktop\agentObject\rag\vector_store.py", line 67, in load_document
+    documents:list[Document]=get_file_documents(path)#读取document对象
+                             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\zyf\Desktop\agentObject\rag\vector_store.py", line 53, in get_file_documents
+    return txt_loader(read_path)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\zyf\Desktop\agentObject\utils\file_handler.py", line 45, in txt_loader
+    return TextLoader(filepath).load()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\zyf\AppData\Local\Programs\Python\Python312\Lib\site-packages\langchain_core\document_loaders\base.py", line 43, in load
+    return list(self.lazy_load())
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\zyf\AppData\Local\Programs\Python\Python312\Lib\site-packages\langchain_community\document_loaders\text.py", line 56, in lazy_load
+    raise RuntimeError(f"Error loading {self.file_path}") from e
+RuntimeError: Error loading data\边后卫.txt

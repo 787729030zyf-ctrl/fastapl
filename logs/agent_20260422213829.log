@@ -1,0 +1,4 @@
+2026-04-22 21:38:30,355 - agent - INFO - vector_store.py:88 - Loaded file successfully: C:\Users\zyf\Desktop\agentObject\data\伪9.txt
+2026-04-22 21:38:32,001 - agent - INFO - vector_store.py:88 - Loaded file successfully: C:\Users\zyf\Desktop\agentObject\data\新闻.pdf
+2026-04-22 21:38:32,691 - agent - INFO - vector_store.py:88 - Loaded file successfully: C:\Users\zyf\Desktop\agentObject\data\经典比赛.txt
+2026-04-22 21:38:33,946 - agent - INFO - vector_store.py:88 - Loaded file successfully: C:\Users\zyf\Desktop\agentObject\data\边后卫.txt

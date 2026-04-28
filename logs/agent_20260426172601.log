@@ -1,0 +1,9 @@
+2026-04-26 17:26:02,138 - agent - INFO - middleware.py:37 - [log_before_model]即将调用模型，有1条消息
+2026-04-26 17:26:04,909 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：football_news_crawler
+2026-04-26 17:26:04,910 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'query': 'Kylian Mbappé', 'category': 'injury'}
+2026-04-26 17:26:04,910 - agent - INFO - middleware.py:23 - [tool monitor]工具football_news_crawler调用成功
+2026-04-26 17:26:04,911 - agent - INFO - middleware.py:37 - [log_before_model]即将调用模型，有3条消息
+2026-04-26 17:26:06,734 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：player_performance_db
+2026-04-26 17:26:06,734 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'full_name': 'Kylian Mbappé', 'metric_focus': 'seasonal_stats'}
+2026-04-26 17:26:06,734 - agent - INFO - middleware.py:23 - [tool monitor]工具player_performance_db调用成功
+2026-04-26 17:26:06,734 - agent - INFO - middleware.py:37 - [log_before_model]即将调用模型，有5条消息

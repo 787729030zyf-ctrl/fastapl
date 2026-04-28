@@ -1,0 +1,5 @@
+2026-04-27 12:44:24,197 - agent - INFO - middleware.py:37 - [log_before_model]即将调用模型，有1条消息
+2026-04-27 12:44:26,182 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：rag_summary
+2026-04-27 12:44:26,183 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'query': '伪9号战术定义与历史案例'}
+2026-04-27 12:44:40,997 - agent - INFO - middleware.py:23 - [tool monitor]工具rag_summary调用成功
+2026-04-27 12:44:40,999 - agent - INFO - middleware.py:37 - [log_before_model]即将调用模型，有3条消息
